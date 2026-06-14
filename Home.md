@@ -6,6 +6,7 @@ Harnetics 是一个**商业航天文档对齐工作台**，面向航天工程团
 
 - [快速开始](Quick-Start)
 - [架构总览](Architecture-Overview)
+- [API 参考](API-Reference)
 - [贡献入口](Contributor-Guide)
 - [术语与场景](Glossary-and-Use-Cases)
 
